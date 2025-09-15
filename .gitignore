@@ -402,3 +402,7 @@ obj/LibraryApi.csproj.nuget.g.targets
 obj/project.assets.json
 
 obj/project.nuget.cache
+
+library.db-shm
+
+library.db-wal
