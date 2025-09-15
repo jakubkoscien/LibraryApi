@@ -2,6 +2,7 @@ using LibraryApi.Controllers;
 using LibraryApi.Data;
 using LibraryApi.Interfaces;
 using LibraryApi.Repositories;
+using LibraryApi.Services;
 using Microsoft.EntityFrameworkCore;
 
 var builder = WebApplication.CreateBuilder(args);
@@ -12,6 +13,7 @@ builder.Services.AddControllers();
 // Learn more about configuring Swagger/OpenAPI at https://aka.ms/aspnetcore/swashbuckle
 builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();
+builder.Services.AddDbContext<LibraryContext>(options => options.UseSqlite("Data Source=library.db"));
 
 var app = builder.Build();
 
