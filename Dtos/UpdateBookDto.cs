@@ -1,10 +1,5 @@
-﻿using System.ComponentModel.DataAnnotations;
+﻿namespace LibraryApi.Dtos;
 
-namespace LibraryApi.Dtos
-{
-    public class UpdateBookDto
-    {   
-        public bool IsRead { get; set; }
-        public int? Rating { get; set; }
-    }
-}
+public record UpdateBookDto(
+    bool IsRead,
+    int? Rating);
